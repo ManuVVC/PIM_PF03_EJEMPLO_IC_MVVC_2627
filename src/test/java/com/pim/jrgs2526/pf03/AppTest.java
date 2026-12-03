@@ -29,7 +29,7 @@ public class AppTest {
             int resultado = main.calcularNota(63);
         }
         catch (IllegalArgumentException e) {
-            Assertions.assertEquals("Error al calcular la nota", e.getMessage());
+            Assertions.assertEquals("Error al calcular nota", e.getMessage());
             return;
         }
         Assertions.fail();
