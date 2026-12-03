@@ -1,9 +1,8 @@
 package com.pim.jrgs2526.pf03;
 
 /**
- * Hello world!
- *
- */
+            Repositorio clonado Manuel Viozquez Camra 2ºDAM 2627
+ -*/
 public class App 
 {
     public static void main( String[] args )
